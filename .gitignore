@@ -1,0 +1,9 @@
+.venv/
+data/
+hw4_nlp.ipynb
+__pycache__/
+.ipynb_checkpoints/
+*.bin
+*.safetensors
+*.pt
+*.pth
